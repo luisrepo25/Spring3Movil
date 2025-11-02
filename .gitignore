@@ -1,0 +1,79 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.lock
+
+# Build outputs
+build/
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/gradlew
+android/gradlew.bat
+android/gradle/
+
+# Firebase (sensible - no versionar)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# iOS
+ios/
+!ios/Runner.xcodeproj/
+!ios/Runner.xcworkspace/
+!ios/Runner/Assets.xcassets/
+!ios/Runner/Base.lproj/
+!ios/Runner/Info.plist
+
+# macOS
+macos/
+
+# Windows
+windows/
+
+# Linux
+linux/
+
+# Web
+web/.dart_tool/
+web/build/
+
+# IDEs
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+.fleet/
+
+# Logs & temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+firebase-debug.log
+
+# OS-specific
+*.DS_Store
+Thumbs.db
+
+# Env files (sensible)
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+
+# Flutter Secure Storage
+flutter_secure_storage.db
+
+# Opcional: si tu equipo no versiona pubspec.lock, descomenta
+# pubspec.lock

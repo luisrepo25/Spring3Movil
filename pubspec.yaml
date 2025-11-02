@@ -1,0 +1,32 @@
+name: Turismo
+description: A new Flutter project
+publish_to: "none"
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  salomon_bottom_bar: ^3.3.2
+  http: ^1.5.0
+  flutter_secure_storage: ^9.2.4
+  url_launcher: ^6.3.0
+  webview_flutter: ^4.4.0
+
+  flutter_dotenv: ^6.0.0
+  firebase_core: ^2.24.0
+  firebase_messaging: ^14.5.0
+  flutter_local_notifications: ^17.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
